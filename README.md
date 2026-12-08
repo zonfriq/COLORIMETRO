@@ -1,4 +1,4 @@
-![COLORÍMETRO: Lector de color con TCS3200 y pantalla LCD](banner.webp)
+![COLORÍMETRO: Lector de color con TCS3200 y pantalla LCD](https://raw.githubusercontent.com/zonfriq/zonfriq/d0674320baa77bd6dd269ae9efeffa39ccdb4d64/docs/portadas/colorimetro.webp)
 
 # COLORÍMETRO
 
